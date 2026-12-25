@@ -21,3 +21,6 @@ template (`bars-replay/v1`), built for a cold-start 72-bar final.
 Local evidence on the dev window (136 bars, 17 cold-start 72h windows,
 approximate fills): median -$16, mean -$12, beat buy-and-hold 13/17,
 minimum 22 trades, worst drawdown 2.1%. Paper money only.
+
+Dev-window grade (kit grader, process driver): net PnL +$9.75,
+35 trades, max drawdown 1.31%, valid, no rejected orders.
